@@ -6,3 +6,4 @@ data/crawl/reviewed.json
 data/crawl/run.log
 .DS_Store
 __pycache__/
+.tools/
