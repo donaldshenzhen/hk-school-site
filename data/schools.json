@@ -2993,7 +2993,19 @@
   "classes": "12",
   "bus": "有 / 有",
   "principal": "宋曼茹",
-  "region": "港岛"
+  "region": "港岛",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "",
+    "deadline": "2026-10-29",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.skhcfcn.edu.hk/article/229",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p231",
@@ -7054,7 +7066,19 @@
   "transport": "巴士：2E、3B、5C、5D、6C、6F、7B、8、8A、8P、11K、11X、12A、15、15X、21、 30X、41、45、85X、106、106A、115、297、796X、E23；\n专线小巴：2、2A、6、6A、8、8S、13、26号；\n港铁：黄埔站A出口（步行3分钟直达学校）何文田站、九龙车站（再转乘巴士或专线小巴）。",
   "s1": "本校接受中一自行分配学位申请。本校参加中学学位分配办法的统一派位（适用于2026 年9月升读中一）。\n教育局成绩次第 – 20% 学业成绩 – 20% 操行及态度 – 20% 面试表现 – 20% 课外活动表现 – 10% 与本校／办学团体的联繫 – 10%",
   "principal": "吴嘉凤",
-  "region": "九龙"
+  "region": "九龙",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "中一",
+    "deadline": "2027-01-04",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.hcs.edu.hk/page/654/?mid=9&amp;m=6706890114682&amp;s=7138816656391",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "s767",
@@ -10739,7 +10763,19 @@
   "transport": "巴士：32、36、40E、40P、40X、43S、46P、46X、47A、47X、48X、73D、73P、73X、\n936、234C、273C、273P、278A、278P、278X、936A；\n专线小巴：94、94S、82、312、403、403A、403P、403X。",
   "s1": "本校接受中一自行分配学位申请。本校参加中学学位分配办法的统一派位（适用于2026 年9月升读中一）。取录优先次序则考虑申请同学的（1） 学术表现（35%） （2） 操行及联课活动表现（35%） （3） 面试表现（30%）而定。\n面试会以小组或个别会见形式进行，以了解学生在语文、常识、社交及生活技能等范畴的水平。",
   "principal": "洪澍",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "中一 中二 中四",
+    "deadline": "2026-06-01",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "https://liping.edu.hk/page/705/?mid=9&amp;m=4357095709467&amp;s=1089144871961",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "s520",
@@ -11304,6 +11340,16 @@
     "kind": "插班",
     "deadline": "2026-12-08",
     "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "link": "https://www.plkflpy.edu.hk/17011/%e6%b6%88%e6%81%af%e6%b4%bb%e5%8b%95/%e6%89%80%e6%9c%89%e6%b6%88%e6%81%af%e5%8f%8a%e6%b4%bb%e5%8b%95/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e6%8b%9b%e6%94%b62026-2027%e5%b9%b4%e5%ba%a6%e4%b8%8a%e5%ad%b8%e6%9c%9f-%e4%ba%8c%e3%80%81%e5%9b%9b%e5%b9%b4%e7%b4%9a%e6%8f%92%e7%8f%ad%e7%94%9f/",
+    "verified": false
+   },
+   {
+    "kind": "插班",
+    "grades": "小一",
+    "deadline": "2026-12-11",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
     "link": "https://www.plkflpy.edu.hk/17011/%e6%b6%88%e6%81%af%e6%b4%bb%e5%8b%95/%e6%89%80%e6%9c%89%e6%b6%88%e6%81%af%e5%8f%8a%e6%b4%bb%e5%8b%95/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e6%8b%9b%e6%94%b62026-2027%e5%b9%b4%e5%ba%a6%e4%b8%8a%e5%ad%b8%e6%9c%9f-%e4%ba%8c%e3%80%81%e5%9b%9b%e5%b9%b4%e7%b4%9a%e6%8f%92%e7%8f%ad%e7%94%9f/",
     "verified": false
    }
@@ -13930,7 +13976,19 @@
   "principal": "廖万里",
   "region": "新界",
   "band": "3C",
-  "bandGroup": "3"
+  "bandGroup": "3",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "中一 中六 小六",
+    "deadline": "2026-07-07",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.bmf.edu.hk/page/36/?m=8651047224344&amp;s=6689872967836",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "s907",
@@ -14640,7 +14698,19 @@
   "classes": "30",
   "bus": "有",
   "principal": "郑风",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "P1 小一",
+    "deadline": "2026-12-10",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.waichow.edu.hk",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p497",
@@ -14789,7 +14859,19 @@
   "classes": "22",
   "bus": "有 / 有",
   "principal": "刘丽清",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一 小二 小六",
+    "deadline": "",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.fkis.edu.hk/page/724/?mid=9&amp;m=2457448987787&amp;s=6741899566471",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p177",
@@ -16812,7 +16894,19 @@
   "classes": "14",
   "bus": "有",
   "principal": "许志民",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一",
+    "deadline": "",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.lautak.edu.hk/page/480/?mid=9&amp;m=8840626788633&amp;s=5995274419611",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p199",
@@ -16961,7 +17055,19 @@
   "through": "保良局罗氏基金中学",
   "bus": "有 / 有",
   "principal": "黄志扬",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一 小六",
+    "deadline": "2026-10-27",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "https://www.plklht.edu.hk/article/448",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p205",
@@ -18180,7 +18286,19 @@
   "classes": "24",
   "bus": "有",
   "principal": "梁佩思",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一 小五",
+    "deadline": "",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.plkcktps.edu.hk/page/884/?mid=9&amp;m=328886668632&amp;s=4540760129754",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p286",
@@ -21873,6 +21991,18 @@
   "transport": "地铁、大屿山区内巴士线（包括东涌区及愉景湾）、大部分由港九新界往返机场（或大屿山）的巴士路线。",
   "s1": "本校接受中一自行分配学位申请。本校参加中学学位分配办法的统一派位（适用于2026 年9月升读中一）。收生准则：要求学生有自我管理的意识及积极的态度。\n比重：面试表现（40%）、小学校内学业成绩（35%）、小学成绩表内评语及操行（15%）、课外活动、服务及奖项（10%）。",
   "principal": "许振隆",
-  "region": "离岛"
+  "region": "离岛",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "中一",
+    "deadline": "2026-10-01",
+    "apply": "",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "exam": "",
+    "link": "http://www.wcbss.edu.hk/page/238/?m=1856462799533&amp;s=2574718426015",
+    "verified": false
+   }
+  ]
  }
 ]

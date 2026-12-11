@@ -227,9 +227,12 @@ def admission_card(item, school):
         f'<p class="ad-meta">{html.escape(school.get("district", ""))} · {html.escape(school.get("type", ""))}'
         f' · {html.escape(item.get("kind", "插班"))} · {html.escape(item.get("grades", ""))}</p>',
     ]
-    if item.get("deadline"):
-        lines.append(f'<p class="ad-dead">截止 <b>{html.escape(item["deadline"])}</b>'
-                     f'<span class="left">{left_days(item["deadline"])}</span></p>')
+    deadline = item.get("deadline", "")
+    if deadline and valid_date(deadline):
+        lines.append(f'<p class="ad-dead">截止 <b>{html.escape(deadline)}</b>'
+                     f'<span class="left">{left_days(deadline)}</span></p>')
+    elif deadline:
+        lines.append(f'<p class="ad-line muted">校方原页日期写作「{html.escape(deadline)}」，未能识别，请以原页为准</p>')
     if item.get("window"):
         lines.append(f'<p class="ad-line">申请期 {html.escape(item["window"])}</p>')
     if item.get("apply"):
@@ -251,6 +254,15 @@ def admission_card(item, school):
         lines.append('<div class="ad-actions">' + "".join(actions) + "</div>")
     lines.append("</article>")
     return "\n".join(lines)
+
+
+def valid_date(value):
+    import datetime
+    try:
+        datetime.date.fromisoformat(value)
+        return True
+    except (ValueError, TypeError):
+        return False
 
 
 def admission_state(item):
@@ -317,6 +329,7 @@ def render(schools, payload, matched):
         .replace("__NSECONDARY__", str(n_secondary)) \
         .replace("__NBAND__", str(n_band)) \
         .replace("__BOARD_COUNT__", str(len(board_html))) \
+        .replace("__OPEN__", str(len(board_html))) \
         .replace("__BOARD__", "\n".join(board_html)) \
         .replace("__EXPIRED_COUNT__", str(len(expired))) \
         .replace("__EXPIRED__", expired_html) \
@@ -328,8 +341,8 @@ TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>香港插班 · 全港中小学插班信息站</title>
-<meta name="description" content="全港 __TOTAL__ 所小学、中学：哪些学校正在收插班生、截止日期、电话、电邮、官网与报名方式，一页查完。">
+<title>港宝插班指南 · 香港中小学插班信息</title>
+<meta name="description" content="港宝插班指南：全港 __TOTAL__ 所小学、中学，哪些学校正在收插班生、截止日期、电话、电邮、官网与报名方式，一页查完。">
 <style>
 *{box-sizing:border-box}
 :root{--bg:#f5f6f8;--card:#fff;--ink:#111827;--mut:#6b7280;--line:#e4e7ec;--acc:#1d4ed8;--acc-soft:#eff3ff;--ok:#047857;--ok-soft:#ecfdf5;--warn:#b45309;--warn-soft:#fffbeb;--red:#b91c1c;--red-soft:#fef2f2}
@@ -428,27 +441,103 @@ footer{margin:26px 0 30px;padding-top:14px;border-top:1px solid var(--line);colo
 @media(max-width:480px){.float{gap:8px;padding:8px 10px}.float img{width:68px;height:68px}.float-text span{font-size:10px}}
 @media print{.float,.float-pill{display:none}}
 
-@media(max-width:420px){.tl li{grid-template-columns:1fr;gap:2px}h1{font-size:20px}}
+@media(max-width:420px){.tl li{grid-template-columns:1fr;gap:2px}}
+
+/* ——— 视觉升级 ——— */
+:root{--bg:#f3f6f7;--card:#fff;--ink:#0f172a;--mut:#64748b;--line:#e3e8ef;
+ --acc:#0f766e;--acc-soft:#e7f7f3;--ok:#0f766e;--ok-soft:#e7f7f3;
+ --warn:#9a5b00;--warn-soft:#fff6e6;--red:#d92d20;--red-soft:#fef3f2;
+ --shadow:0 1px 2px rgba(16,24,40,.04),0 10px 26px rgba(16,24,40,.06)}
+body{background:
+ radial-gradient(900px 320px at 50% -140px,#e6f4f0 0%,rgba(230,244,240,0) 70%),
+ var(--bg);background-attachment:fixed}
+header{background:transparent;border-bottom:none;padding:24px 0 4px}
+.hwrap{align-items:center}
+.brand{display:flex;align-items:center;gap:11px}
+.logo{width:42px;height:42px;flex:none;border-radius:13px;color:#fff;font-size:20px;font-weight:700;
+ display:grid;place-items:center;background:linear-gradient(140deg,#0f766e,#2dd4bf);
+ box-shadow:0 8px 18px rgba(15,118,110,.28)}
+h1{font-size:25px;font-weight:700;letter-spacing:.2px}
+.sub{margin:4px 0 0;font-size:13px;color:var(--mut)}
+.live{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:4px 11px;border-radius:20px;
+ font-size:12px;color:#0b5f57;background:#e7f7f3;border:1px solid #c7ece4}
+.live b{font-weight:600}
+.live i{width:7px;height:7px;border-radius:50%;background:#10b981;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.55)}
+ 70%{box-shadow:0 0 0 7px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+.hqr{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:15px;padding:13px 15px;box-shadow:var(--shadow)}
+.tile b{display:block;font-size:22px;line-height:1.25;color:#0f766e;font-weight:700;letter-spacing:.3px}
+.tile span{font-size:12px;color:var(--mut)}
+.stickybar{background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(10px);
+ border-bottom:1px solid var(--line);padding:9px 0;box-shadow:0 6px 18px rgba(16,24,40,.04)}
+.seg button{border-radius:20px;background:#fff;border:1px solid #e3e8ef;font-size:12.5px;
+ padding:5px 12px;transition:all .16s}
+.seg button:hover{border-color:#b9c4d1}
+.seg button.on{background:#0f766e;border-color:#0f766e;color:#fff;box-shadow:0 4px 12px rgba(15,118,110,.24)}
+h2{font-size:17px;padding-left:12px;position:relative;margin-bottom:8px}
+h2::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:4px;border-radius:4px;
+ background:linear-gradient(180deg,#2dd4bf,#0f766e)}
+h2 .n{font-size:12px;color:var(--mut);font-weight:400}
+section{margin-top:26px}
+.board{gap:12px}
+.ad{border:none;border-radius:16px;padding:15px 16px 14px;box-shadow:var(--shadow);
+ position:relative;overflow:hidden;transition:transform .16s ease,box-shadow .16s ease}
+.ad::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#0f766e}
+.ad.check::before{background:#e8a33d}
+.ad.closed::before{background:#cbd5e1}
+.ad:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(16,24,40,.11)}
+.ad h3{font-size:15.5px;font-weight:650}
+.ad-meta{color:var(--mut);font-size:12px}
+.ad-dead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.ad-dead b{color:var(--ink);font-weight:650}
+.ad-dead .left{margin-left:0;background:var(--red-soft);color:#b42318;border-radius:20px;
+ padding:1px 9px;font-size:11.5px;font-weight:500}
+.ad-line{font-size:13px;color:#334155;margin-top:7px}
+.ad-actions{margin-top:11px}
+.btn{border-radius:10px;padding:7px 13px;font-size:12.5px;border:1px solid var(--acc);background:var(--acc);
+ color:#fff;box-shadow:0 4px 10px rgba(15,118,110,.18);transition:.15s}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:#fff;color:#334155;border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:#b9c4d1;background:#f8fafc}
+.pill{border-radius:20px;padding:3px 9px;font-size:11px;font-weight:500}
+.filters{border-radius:16px;box-shadow:var(--shadow);gap:11px}
+.search{border-radius:11px;border-color:#e3e8ef;background:#fbfcfd}
+.search:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.10);background:#fff}
+.sch{border-radius:14px;transition:box-shadow .16s,transform .16s;box-shadow:0 1px 2px rgba(16,24,40,.03)}
+.sch:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.expired{border-radius:14px;box-shadow:var(--shadow);border-color:var(--line)}
+.more{border-radius:12px;background:#fff;box-shadow:var(--shadow);border:none}
+.float{box-shadow:0 12px 30px rgba(16,24,40,.18)}
+.float-pill{background:#0f766e;box-shadow:0 8px 20px rgba(15,118,110,.35)}
+@media(max-width:480px){.hero{gap:8px}.tile{padding:11px 12px}.tile b{font-size:19px}
+ .tile span{font-size:11px}h1{font-size:21px}.logo{width:36px;height:36px;font-size:17px}}
+html,body{overflow-x:hidden}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
   <div class="wrap hwrap">
     <div class="hmain">
-      <h1>香港插班</h1>
-      <p class="sub">全港小学、中学插班信息 —— 哪所在收、什么时候截止、怎么联系、怎么递表</p>
-      <div class="stats">
-        <span>__TOTAL__ 所学校</span>
-        <span>小学 __NPRIMARY__</span>
-        <span>中学 __NSECONDARY__</span>
-        <span>数据更新 __UPDATED__</span>
+      <div class="brand">
+        <span class="logo">港</span>
+        <div>
+          <h1>港宝插班指南</h1>
+          <p class="sub">全港小学、中学插班信息 —— 哪所在收、什么时候截止、怎么联系、怎么递表</p>
+        </div>
       </div>
+      <div class="live"><i></i>数据更新于 __UPDATED__ · 在招 <b>__OPEN__</b> 条</div>
     </div>
     <div class="hqr">
       <a href="__QR__" target="_blank" rel="noopener" title="点击放大二维码"><img src="__QR__" alt="微信二维码"></a>
       <div><b>微信扫码</b><span>每周最新插班信息<br>家长插班信息共享群</span></div>
     </div>
+  </div>
+  <div class="wrap hero">
+    <div class="tile"><b>__OPEN__</b><span>正在招收</span></div>
+    <div class="tile"><b>__TOTAL__</b><span>全港学校</span></div>
+    <div class="tile"><b>__UPDATED__</b><span>最近更新</span></div>
   </div>
 </header>
 
