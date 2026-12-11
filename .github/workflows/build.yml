@@ -1,0 +1,33 @@
+name: build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 重新生成 index.html
+        run: python3 build.py
+
+      - name: 提交站点
+        run: |
+          git config user.name "hk-school-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add index.html data/admissions.json
+          if git diff --cached --quiet; then
+            echo "站点无变化"
+          else
+            git commit -m "build: 重建站点 $(date +%F)"
+            git push
+          fi

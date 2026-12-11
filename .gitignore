@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+public/
+data/crawl/review.html
+data/crawl/reviewed.json
+data/crawl/run.log
+.DS_Store
+__pycache__/

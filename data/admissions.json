@@ -1,0 +1,1689 @@
+{
+  "updated": "2026-12-11",
+  "note": "只记录可核对的事实：年级、截止日、材料、报名渠道。verified=true 表示已见校方原页或官方 PDF；verified=false 表示只见资讯汇总，递交前须致电确认。",
+  "items": [
+    {
+      "match": "港九街坊妇女会孙方中书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一、中二及以上",
+      "deadline": "2026-12-22",
+      "apply": "亲身交回校务处",
+      "summary": "只收亲身递交，邮寄、传真、电邮一律不处理。申请表须贴照片，附最近两年成绩表、身份证或出生证明副本、艺体或服务优异记录；中一转校或叩门另附注册证副本。",
+      "exam": "校方个别通知笔试，笔试后约一个月内通知面试",
+      "link": "https://sunfc.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E4%B8%AD%E4%B8%80%E7%B4%9A%20%2826-27%E5%B9%B4%E5%BA%A6%29",
+      "verified": true
+    },
+    {
+      "match": "圣杰灵女子中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中五",
+      "window": "2026-09-08 至 2027-07-07",
+      "deadline": "2027-07-07",
+      "apply": "电邮 transferadmission@scsg.edu.hk，主题「插班生入学申请-学生姓名」",
+      "summary": "附申请表、最近三个学期成绩表副本及其他证明。按递交先后处理，宜早交。",
+      "exam": "校方筛选后通知面试及笔试，7 月中旬前电话通知",
+      "link": "https://www.scsg.edu.hk/tc/subject/transfer-admission",
+      "verified": true
+    },
+    {
+      "match": "慕光英文书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中五（本地课程）",
+      "window": "2026-12-08 至 2027-03-02",
+      "deadline": "2027-03-02",
+      "apply": "网上或到校交表",
+      "summary": "附身份证明、过去两学年成绩表及课外活动优异记录副本。入学试中英数各一小时，试费 HK$70 不设退款。",
+      "exam": "入学试中、英、数各一小时；试费 HK$70",
+      "phoneNote": "中考年级空缺先致电 2341 2932 确认",
+      "verified": false
+    },
+    {
+      "match": "世界龙冈学校刘皇发中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中四",
+      "deadline": "2026-12-12",
+      "summary": "校方网页暂未见 2026/27 插班专页，递交前先致电确认目标年级空缺及截止日。",
+      "verified": false
+    },
+    {
+      "match": "佛教觉光法师中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中四",
+      "deadline": "2027-01-29",
+      "summary": "未取得校方插班公告原页，先致电核实年级空缺与收表安排。",
+      "verified": false
+    },
+    {
+      "match": "香港道教联合会圆玄学院第一中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中四",
+      "summary": "常设插班途径，未公布截止日；校方首页未见本轮公告，先致电核实。",
+      "verified": false
+    },
+    {
+      "match": "顺德联谊总会李兆基中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中五",
+      "deadline": "2026-12-22",
+      "summary": "以校网「插班申请」页为准；递交后笔试 2027-01-09（六）上午，1/19 到校。",
+      "exam": "笔试 2027-01-09 上午，1/19 到校",
+      "verified": false
+    },
+    {
+      "match": "元朗公立中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中四",
+      "deadline": "2026-12-22",
+      "summary": "以校网公布为准；递交前先致电确认年级空缺。",
+      "verified": false
+    },
+    {
+      "match": "圣公会圣三一堂中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中五",
+      "deadline": "2027-01-15",
+      "summary": "以校网公布为准；递交前先致电确认。",
+      "verified": false
+    },
+    {
+      "match": "圣公会基孝中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一至中五",
+      "summary": "现可申请、无明确截止日；以校网公布为准。",
+      "verified": false
+    },
+    {
+      "match": "香港兆基创意书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中四",
+      "deadline": "2027-02-15",
+      "summary": "中二、中三第一轮 11-30 已截止；中四另一轮仍开放，勿选错年级。",
+      "verified": false
+    },
+    {
+      "match": "播道书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中二至中六",
+      "deadline": "2027-04-30",
+      "summary": "全年滚动收生，有位即安排考试；中一是否有春季空缺须先问校方。",
+      "verified": false
+    },
+    {
+      "match": "中华基金中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-10-06 10:00 至 2026-12-14",
+      "deadline": "2026-12-14",
+      "apply": "校方网上申请",
+      "summary": "与春季插班是两条不同通道，春季已于 12-02 截止，勿选错入口。",
+      "link": "https://cfss.edu.hk/en/news.php?wid=56&cid=5",
+      "verified": true
+    },
+    {
+      "match": "香岛中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-11-02 至 2026-12-07",
+      "deadline": "2026-12-07",
+      "apply": "先网上填表，再亲身或委托亲友交列印表",
+      "summary": "网上填表 12-07 已截止；12-10 或以前须亲身补交列印表及证明文件，不收邮寄。中一学额 128，报名费 HK$75。",
+      "exam": "一试 2027-01-16，二试 2/20–3/20",
+      "status": "closed",
+      "link": "https://heungto.edu.hk/index.php/zh/admission/2728s1",
+      "verified": true
+    },
+    {
+      "match": "保良局颜宝铃书院",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-11-16 09:00 至 2026-12-24 23:59",
+      "deadline": "2026-12-24",
+      "apply": "校方网上申请",
+      "summary": "收生比重：小学学术 60%、面试 10%、课外活动 15%、操行 15%；如改录影，1/16 前缴交。",
+      "link": "https://www.npl.edu.hk/en/site/view?name=F.1%20Admission",
+      "verified": true
+    },
+    {
+      "match": "将军澳香岛中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-11-24 至 2027-01-07",
+      "deadline": "2027-01-07",
+      "apply": "校方网上申请",
+      "summary": "须有香港居留权、操行 B 或以上；交最近三年成绩表及居港证明。报名费 HK$75。",
+      "exam": "面试 2027-01-09（六），父母须陪同，不接受改期",
+      "link": "https://www.tko.heungto.net/tc/content.php?wid=201",
+      "verified": true
+    },
+    {
+      "match": "王肇枝中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "收生讲座 2026-12-12；自行分配学位递交 2027-01-04 至 01-18。",
+      "verified": true
+    },
+    {
+      "match": "迦密柏雨中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "自行分配 40 个、统一派位 84 个；收生准则：学业 50%、课外 20%、面试 20%、操行 10%。",
+      "exam": "面试 2027-03-06（英＋粤）",
+      "verified": true
+    },
+    {
+      "match": "圣公会莫寿增会督中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "官网须知明列内地或海外新来港儿童申领自行分配表的途径；插班两轮截止 6/30、11/30（中二至中四、中一至中三）。",
+      "verified": true
+    },
+    {
+      "match": "佛教沈香林纪念中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "自行分配学额 30 个；表格 11-02 起派发，1/4–1/18 递交。需小五全年上下学期成绩表、小六成绩表（如有）、证件相、回邮信封。",
+      "exam": "面试 2027-03-06（后备 03-13），2/26 或以前电话通知",
+      "verified": true
+    },
+    {
+      "match": "基督教宣道会宣基中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "自行分配 2027-01-04 至 01-18，网上或校务处取表；1/18 17:00 亲临递交截止，电子平台递交至 23:59。",
+      "verified": true
+    },
+    {
+      "match": "圣公会林裘谋中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "11-28 已办中一简介会及资讯日，官网「中一入学程序」「面试内容」「面试样题」三份 PDF 可作准备。",
+      "verified": true
+    },
+    {
+      "match": "喇沙书院",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "自行分配 76 个学额，学业等占 60%、面试 40%，不设笔试；1/4–1/18 申请并另填校方网表。",
+      "exam": "两轮面试：1 月中旬、1 月下旬至 2 月",
+      "verified": false
+    },
+    {
+      "match": "香港华仁书院",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-18",
+      "summary": "官方页确认 1/4–1/18 自行分配申请期；扩招至 180 个学额一说未见校方公布，先致电。",
+      "verified": true
+    },
+    {
+      "match": "香港神託会培基书院",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-10-20 至 2026-12-10",
+      "deadline": "2026-12-10",
+      "apply": "校方网上申请",
+      "summary": "简介会 11/21–22，面试在 2027 年 1 月；截止日以校方公布为准。",
+      "verified": false
+    },
+    {
+      "match": "香港浸会大学附属学校王锦辉中小学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "window": "2026-11-14 至 2026-12-09",
+      "deadline": "2026-12-09",
+      "apply": "校方网上申请",
+      "summary": "11-14 开放日；面试日待公布，截止日以校方公布为准。",
+      "verified": false
+    },
+    {
+      "match": "赛马会体艺中学",
+      "level": "secondary",
+      "kind": "中一入学",
+      "grades": "中一（2027/28）",
+      "deadline": "2027-01-20",
+      "summary": "可另行申请，不占「最多两校」名额；如同年获派位学校录取，按选校次序分配。",
+      "verified": false
+    },
+    {
+      "match": "东华三院王余家洁纪念小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P6 小一 小二 小五",
+      "deadline": "2021-02-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.wyjjmps.edu.hk/Gallery01/Single/2748/activity/1",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会何福堂书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五 小五 小六",
+      "deadline": "2026-07-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.hftc.edu.hk/tc/content.php?wid=49",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会何福堂小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.hft.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会全完第一小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小三 小二 小五 小六 小四",
+      "deadline": "2026-04-29",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.cyf.edu.hk/news_detail.php?id=129",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会协和小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小三 小五 小四",
+      "deadline": "2026-11-09",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.heepwoh.edu.hk/tc/latest_new/2026-2027%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%AD%B8%E6%9C%9F1%E6%9C%88%E5%85%A5%E5%AD%B8-%E5%90%84%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会协和小学（长沙湾）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2027-01-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.heepwohcsw.edu.hk/?page_id=1963",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基全小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.cccktps.edu.hk/tc/admissions",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基慧小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kws.edu.hk/zh_tw/site/view?name=%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基慧小学（马湾）",
+      "level": "primary",
+      "kind": "插班",
+      "deadline": "2022-05-26",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kwmwps.edu.hk/?page_id=294",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基智中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.keichi.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=6&amp;pageId=9&amp;nnnid=7",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基湾小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.keiwan.edu.hk/tc/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "中华基督教会基湾小学（爱蝶湾）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小三 小二 小五 小六 小四",
+      "deadline": "2018-05-23",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ccckeiwan.edu.hk/tc/news_detail.php?id=998",
+      "verified": false
+    },
+    {
+      "match": "中西区圣安多尼学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小五",
+      "deadline": "2026-11-19",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.cwsa.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "丽泽中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中五 中六 小五 小六",
+      "deadline": "2026-11-13",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.laichack.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "九龙塘学校（中学部）",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "S1 中一",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ktsss.edu.hk/tc/f1_enrol/22-23ApplicationForm",
+      "verified": false
+    },
+    {
+      "match": "九龙塘学校（小学部）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小四",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ktsps.edu.hk/9/02.html",
+      "verified": false
+    },
+    {
+      "match": "九龙塘宣道小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.apskt.edu.hk/application.php",
+      "verified": false
+    },
+    {
+      "match": "五旬节圣洁会永光小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一",
+      "deadline": "2026-09-17",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://wkjs.edu.hk/%e6%95%99%e5%ad%b8%e5%8f%8a%e8%aa%b2%e7%a8%8b%e7%89%b9%e8%89%b2/%e5%b0%8f%e4%b8%80%e5%85%a5%e5%ad%b8%e5%8f%8a%e5%90%84%e7%b4%9a%e6%8f%92%e7%8f%ad/",
+      "verified": false
+    },
+    {
+      "match": "五邑司徒浩中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五",
+      "deadline": "2026-07-21",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.szetoho.edu.hk/zh_tw/news/view?id=70",
+      "verified": false
+    },
+    {
+      "match": "仁济医院罗陈楚思小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2021-12-31",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://lccs.edu.hk/admission",
+      "verified": false
+    },
+    {
+      "match": "仁爱堂田家炳小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-17",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.yottkpps.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=1&amp;pageId=1&amp;nnnid=173",
+      "verified": false
+    },
+    {
+      "match": "佛教林炳炎纪念学校（香港佛教联合会主办）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.blbyms.edu.hk/tc/post/%E5%85%A5%E5%AD%B8%E5%8F%8A%E5%8D%87%E4%B8%AD",
+      "verified": false
+    },
+    {
+      "match": "佛教沈香林纪念中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中六",
+      "deadline": "2026-11-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.bsc.edu.hk/%e7%94%b3%e8%ab%8b%e5%85%a5%e5%ad%b8/%e5%90%84%e7%b4%9a%e6%8f%92%e7%8f%ad-%e8%bd%89%e6%a0%a1%e7%94%b3%e8%ab%8b/",
+      "verified": false
+    },
+    {
+      "match": "佛教黄焯菴小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.bwcups.edu.hk/2021/04/20/%e6%8b%9b%e6%94%b62020-2021%e5%8f%8a2021-2022%e5%b9%b4%e5%ba%a6%e5%90%84%e7%b4%9a%e6%8f%92%e7%8f%ad%e7%94%9f%e7%94%b3%e8%ab%8b%e4%ba%8b%e5%ae%9c/",
+      "verified": false
+    },
+    {
+      "match": "保良局冯晴纪念小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-01-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plkfcmps.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=17&amp;pageId=33&amp;nnnid=126",
+      "verified": false
+    },
+    {
+      "match": "保良局田家炳小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-10-16",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plktkp.edu.hk/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E8%B3%87%E8%A8%8A",
+      "verified": false
+    },
+    {
+      "match": "保良局罗氏基金中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中二 中五",
+      "deadline": "2026-11-10",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plklfc.edu.hk/en/application-transfer-admission-secondary-two-secondary-five-%E4%B8%AD%E4%BA%8C%E8%87%B3%E4%B8%AD%E4%BA%94%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "保良局西区妇女福利会冯李佩瑶小学",
+      "level": "primary",
+      "kind": "插班",
+      "deadline": "2026-12-08",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plkflpy.edu.hk/17011/%e6%b6%88%e6%81%af%e6%b4%bb%e5%8b%95/%e6%89%80%e6%9c%89%e6%b6%88%e6%81%af%e5%8f%8a%e6%b4%bb%e5%8b%95/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e6%8b%9b%e6%94%b62026-2027%e5%b9%b4%e5%ba%a6%e4%b8%8a%e5%ad%b8%e6%9c%9f-%e4%ba%8c%e3%80%81%e5%9b%9b%e5%b9%b4%e7%b4%9a%e6%8f%92%e7%8f%ad%e7%94%9f/",
+      "verified": false
+    },
+    {
+      "match": "保良局锦泰小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-11-25",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.grandmont.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E8%B3%87%E8%A8%8A",
+      "verified": false
+    },
+    {
+      "match": "保良局陈溢小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-21",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plkcy.edu.hk/%e5%ad%b8%e6%a0%a1%e8%b3%87%e8%a8%8a/%e5%85%a5%e5%ad%b8%e5%8f%8a%e5%8d%87%e4%b8%ad/%e5%85%a5%e5%ad%b8%e8%b3%87%e8%a8%8a/",
+      "verified": false
+    },
+    {
+      "match": "保良局马锦明中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中五 中六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.plkmkmc.edu.hk/%E5%90%84%E7%B4%9A%E8%BD%89%E6%A0%A1%E7%94%B3%E8%AB%8B%EF%BC%88%E5%85%A8%E5%B9%B4%EF%BC%89transfer-application",
+      "verified": false
+    },
+    {
+      "match": "元朗公立中学校友会邓兆棠中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中四",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tstss.edu.hk/%e4%b8%ad%e4%ba%8c%e8%87%b3%e4%b8%ad%e5%9b%9b%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/",
+      "verified": false
+    },
+    {
+      "match": "元朗商会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.ylmaps.edu.hk/%E5%B0%8F%E4%BA%8C%E8%87%B3%E5%B0%8F%E4%BA%94%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "元朗朗屏邨惠州学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P2 P3 P4 P5 P6",
+      "deadline": "2026-11-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.hzit.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "北角官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.npgps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "华德学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五 小六",
+      "deadline": "2026-09-09",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.bishopwalsh.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "南丫北段公立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.nls.edu.hk/tc/content.php?wid=124",
+      "verified": false
+    },
+    {
+      "match": "博爱医院历届总理联谊会梁省德中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五 中六 中四",
+      "deadline": "2026-12-05",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.lstc.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "博爱医院历届总理联谊会梁省德学校",
+      "level": "primary",
+      "kind": "插班",
+      "deadline": "2026-12-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.yuenlonglsts.edu.hk/%e6%8f%92%e7%8f%ad%e8%b3%87%e8%a8%8a/",
+      "verified": false
+    },
+    {
+      "match": "厂商会中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中四 小五 小六",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://cmass.edu.hk/%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/",
+      "verified": false
+    },
+    {
+      "match": "台山商会学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ts.edu.hk/zh_tw/site/view?name=%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E8%A1%8C%E4%BA%8B%E6%9B%86",
+      "verified": false
+    },
+    {
+      "match": "合一堂学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-09-17",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://hycs.edu.hk/primary-one-admission/",
+      "verified": false
+    },
+    {
+      "match": "启基学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-08",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ccs.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "啬色园主办可誉中学暨可誉小学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 小六",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://ss.hoyu.edu.hk/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/",
+      "verified": false
+    },
+    {
+      "match": "啬色园主办可铭学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.homing.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "嘉诺撒圣家学校（九龙塘）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.holyfamilykt.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "嘉诺撒圣心学校私立部",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小三 小四",
+      "deadline": "2026-11-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.shcsps.edu.hk/CP/pG/53/214/75",
+      "verified": false
+    },
+    {
+      "match": "圣保罗男女中学附属小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P3 P5",
+      "deadline": "2025-05-22",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.spccps.edu.hk/tc/latest_new/%E6%9C%89%E9%97%9C-2025-%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E6%8B%9B%E6%94%B6",
+      "verified": false
+    },
+    {
+      "match": "圣公会主风小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小四",
+      "deadline": "2025-11-11",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhhsps.edu.hk/zh_tw/news/view?id=203",
+      "verified": false
+    },
+    {
+      "match": "圣公会九龙湾基乐小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-10",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.kbkeilok.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "圣公会仁立纪念小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-11-30",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ylm.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "圣公会嘉福荣真小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P4 小一 小六",
+      "deadline": "2026-11-09",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhkfwc.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "圣公会圣约翰曾肇添小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2026-05-29",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhsjtst.edu.hk/contact.php?id=213",
+      "verified": false
+    },
+    {
+      "match": "圣公会基乐小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五 小六",
+      "deadline": "2027-06-30",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhklps.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E8%B3%87%E6%96%99",
+      "verified": false
+    },
+    {
+      "match": "圣公会基显小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhkeihin.edu.hk/tc/content.php?wid=74",
+      "verified": false
+    },
+    {
+      "match": "圣公会基荣小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhkwps.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "圣公会奉基千禧小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P3 中一 小一",
+      "deadline": "2026-11-26",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.fkmps.edu.hk/zh_tw/photoAlbums/view?id=705",
+      "verified": false
+    },
+    {
+      "match": "圣公会德田李兆强小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-01-12",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhttlsk.edu.hk:443/tc/news_detail.php?id=1353",
+      "verified": false
+    },
+    {
+      "match": "圣公会李福庆中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中四",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.lfh.edu.hk/school/admission.html",
+      "verified": false
+    },
+    {
+      "match": "圣公会柴湾圣米迦勒小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五",
+      "deadline": "2026-11-29",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://skhcwsms.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "圣公会梁季彜中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhlkyss.edu.hk/%E4%B8%AD%E4%BA%8C%E8%87%B3%E4%B8%AD%E4%BA%94%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "圣公会田湾始南小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2024-25-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tcn.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "圣公会蒙恩小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小六",
+      "deadline": "2026-05-09",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhmungyanps.edu.hk/tc/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "圣公会蔡功谱中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中二 中六 中四 小五",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tkp.edu.hk/web/%e7%94%b3%e8%ab%8b%e5%85%a5%e5%ad%b8/",
+      "verified": false
+    },
+    {
+      "match": "圣公会阮郑梦芹银禧小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小五 小六",
+      "deadline": "2026-09-21",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.skhycmcj.edu.hk/zh_tw/site/view?name=%E9%81%9E%E4%BA%A42027%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%E9%A0%88%E7%9F%A5",
+      "verified": false
+    },
+    {
+      "match": "圣博德学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2027-01-25",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.sps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "圣类斯中学（小学部）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五 小六",
+      "deadline": "2024-09-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.stlouisps.edu.hk/tc/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "大埔官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "K3 小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tpgps.edu.hk/tc/webpage.php?cid=94&fid=25&ffid=0",
+      "verified": false
+    },
+    {
+      "match": "大埔浸信会公立学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2025-02-14",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tpbps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E8%B3%87%E8%A8%8A",
+      "verified": false
+    },
+    {
+      "match": "天主教伍华中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "S4 S6 中一 中四",
+      "deadline": "2025-10-03",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ngwahsec.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "天主教南华中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 小五 小六",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.nwcss.edu.hk/zh_tw/site/view?name=%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "天主教柏德学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://bpcs.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=79&amp;pageId=98&amp;nnnid=130",
+      "verified": false
+    },
+    {
+      "match": "天主教领岛学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.lingto.edu.hk/tc/school.php?id=33",
+      "verified": false
+    },
+    {
+      "match": "天水围官立中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中二 中四",
+      "deadline": "2027-03-15",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tswgss.edu.hk/%E7%94%B3%E8%AB%8B%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A",
+      "verified": false
+    },
+    {
+      "match": "天水围循道衞理中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中六",
+      "deadline": "2027-01-18",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tswmc.edu.hk/articles/81",
+      "verified": false
+    },
+    {
+      "match": "太古小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.tps.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E4%BA%8B%E5%AE%9C-0",
+      "verified": false
+    },
+    {
+      "match": "宝血会伍季明纪念学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kmw.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5",
+      "verified": false
+    },
+    {
+      "match": "宝觉中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中五 中六",
+      "deadline": "2026-11-18",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.pokok.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "将军澳官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 小一 小五",
+      "deadline": "2026-11-25",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tkogps.edu.hk/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "将军澳循道卫理小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-03-27",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tkomps.edu.hk/zh_tw/site/view?name=ADMIN-D",
+      "verified": false
+    },
+    {
+      "match": "循理会美林小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.fmml.edu.hk/content.php?wid=62",
+      "verified": false
+    },
+    {
+      "match": "循道学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小二 小五",
+      "deadline": "2026-04-13",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kmsch.edu.hk/tc/content.php?wid=251",
+      "verified": false
+    },
+    {
+      "match": "德爱中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "S1 S4 中一 中四",
+      "deadline": "2026-12-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.takoi.edu.hk/content.php?wid=19",
+      "verified": false
+    },
+    {
+      "match": "慈云山圣文德天主教小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "K3 中一 小一 小二 小六",
+      "deadline": "2027-06-10",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tsbcps.edu.hk/tc/202728%E5%B0%8F%E4%B8%80%E7%B5%B1%E4%B8%80%E6%B4%BE%E4%BD%8D%E8%A8%BB%E5%86%8A%E9%A0%88%E7%9F%A5%E5%8F%8A%E5%B0%8F%E4%B8%80%E5%BE%8C%E5%82%99%E7%94%9F%E5%8F%A9%E9%96%80%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "慈幼学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-12-11",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.salesian.edu.hk/wp/interim_admission/",
+      "verified": false
+    },
+    {
+      "match": "慈航学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.chihong.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "慕光英文书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中五 中六 中四 小六",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.mukuang.edu.hk/%e6%8b%9b%e7%94%9f%e7%b0%a1%e7%ab%a0/",
+      "verified": false
+    },
+    {
+      "match": "救世军田家炳学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-12",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://satkp.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F",
+      "verified": false
+    },
+    {
+      "match": "旅港开平商会学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.hpccps.edu.hk/latest_new/2027-28%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5",
+      "verified": false
+    },
+    {
+      "match": "曾梅千禧学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小六",
+      "deadline": "2026-11-18",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.tmms.edu.hk/index.php?route=media/news/info&article=2502",
+      "verified": false
+    },
+    {
+      "match": "柴湾角天主教小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "K2 K3 小一",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.cwk.edu.hk/study/",
+      "verified": false
+    },
+    {
+      "match": "梁文燕纪念中学（沙田）",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中四",
+      "deadline": "2026-06-08",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.hlmssst.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=37&amp;pageId=59&amp;nnnid=64",
+      "verified": false
+    },
+    {
+      "match": "沙田围胡素贞博士纪念学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小六",
+      "deadline": "2026-09-21",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.stwdcfwms.edu.hk/tc/content.php?wid=110#content",
+      "verified": false
+    },
+    {
+      "match": "沙田崇真学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2027-06-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.stts.edu.hk/tc/%E5%B0%8F%E4%B8%80%E5%BE%8C%E8%A3%9C%E5%AD%B8%E4%BD%8D",
+      "verified": false
+    },
+    {
+      "match": "沪江小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-10-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.sap.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&styleId=1&newsType=generalAnouncement#news744",
+      "verified": false
+    },
+    {
+      "match": "浸信会吕明才小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-05",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.blmcps.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "深水埗官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.sspgps.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F",
+      "verified": false
+    },
+    {
+      "match": "港九街坊妇女会孙方中书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 小五 小六",
+      "deadline": "2026-09-11",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://sunfc.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E4%B8%AD%E4%B8%80%E7%B4%9A+%2826-27%E5%B9%B4%E5%BA%A6%29",
+      "verified": false
+    },
+    {
+      "match": "港九街坊妇女会孙方中小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-11-25",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.sfc.edu.hk/site/view?name=2027%E8%87%B32028%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8++%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E5%85%A5%E5%AD%B8%E8%A8%BB%E5%86%8A%E4%BA%8B%E5%AE%9C",
+      "verified": false
+    },
+    {
+      "match": "港大同学会小学",
+      "level": "primary",
+      "kind": "插班",
+      "deadline": "2026-06-11",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.hkugaps.edu.hk/tc/about-us/admissions/p2-p5-admission",
+      "verified": false
+    },
+    {
+      "match": "港澳信义会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小五 小四",
+      "deadline": "2026-12-08",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.hkmlcps.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "港澳信义会黄陈淑英纪念学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P4 小一",
+      "deadline": "2026-07-07",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.wcsy.edu.hk/category/%e5%ad%b8%e6%a0%a1%e6%a6%82%e8%a6%bd/%e5%b0%8f%e4%b8%80%e5%8f%8a%e6%8f%92%e7%8f%ad%e7%94%9f%e5%85%a5%e5%ad%b8%e8%b3%87%e6%96%99/",
+      "verified": false
+    },
+    {
+      "match": "潮州会馆中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五 中六 中四 小五",
+      "deadline": "2026-07-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://ccass.edu.hk/admissions/",
+      "verified": false
+    },
+    {
+      "match": "献主会圣马善乐小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-05-19",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.semops.edu.hk/latest_new/2026-2027%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8",
+      "verified": false
+    },
+    {
+      "match": "献主会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五 小六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ops.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=119&pageId=323",
+      "verified": false
+    },
+    {
+      "match": "玛利诺修院学校（中学部）",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中四",
+      "deadline": "2027-01-19",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.mcs.edu.hk/%E4%B8%AD%E4%BA%8C%E8%87%B3%E4%B8%AD%E5%9B%9B%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "玛利诺神父教会学校（小学部）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P3 P4 P5 P6 小一",
+      "deadline": "2026-12-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.mfsp.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "真铎学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.cts.edu.hk/admission.php?cid=32",
+      "verified": false
+    },
+    {
+      "match": "石湖墟公立学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2026-11-30",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.swhps.edu.hk/index.php?s=2_52&tid=188",
+      "verified": false
+    },
+    {
+      "match": "福建中学（小西湾）",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.fss.edu.hk/tc/secondary-1-discretionary-admission",
+      "verified": false
+    },
+    {
+      "match": "福德学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://bfordms.edu.hk/%e5%85%a5%e5%ad%b8%e4%ba%8b%e5%ae%9c/",
+      "verified": false
+    },
+    {
+      "match": "福德学社小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-05-26",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.ftesps.edu.hk/26-27%e5%b0%8f%e4%b8%80%e5%be%8c%e8%a3%9c%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/",
+      "verified": false
+    },
+    {
+      "match": "福荣街官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.fwsgps.edu.hk/%e5%85%a5%e5%ad%b8%e9%a0%88%e7%9f%a5/",
+      "verified": false
+    },
+    {
+      "match": "秀茂坪天主教小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2021-12-31",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.smpcps.edu.hk/%E5%B0%8F%E4%B8%80%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5",
+      "verified": false
+    },
+    {
+      "match": "纺织学会美国商会胡汉辉中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "S4 S6 中一 中五 中四",
+      "deadline": "2026-12-07",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://tiaccwhf.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "胡素贞博士纪念学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-06-16",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.dcfwms.edu.hk/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E6%8F%92%E7%8F%AD%E7%94%9F",
+      "verified": false
+    },
+    {
+      "match": "英皇书院同学会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kcobaps1.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%C2%A0",
+      "verified": false
+    },
+    {
+      "match": "英皇书院同学会小学第二校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.kcobaps2.edu.hk/tc/latest_new/%E6%9C%89%E9%97%9C%E6%8B%9B%E6%94%B62026-2027%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%AD%B8%E6%9C%9F%E4%B8%80%E8%87%B3%E5%9B%9B%E5%B9%B4%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E4%BA%8B%E5%AE%9C",
+      "verified": false
+    },
+    {
+      "match": "荃湾官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-09-17",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.twgps.edu.hk/tc/content.php?wid=16",
+      "verified": false
+    },
+    {
+      "match": "荃湾潮州公学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.twccps.edu.hk/%e5%ad%b8%e6%a0%a1%e8%b3%87%e8%a8%8a/%e5%85%a5%e5%ad%b8%e8%b3%87%e8%a8%8a/2019-2020-%e5%b9%b4%e5%ba%a6%e6%8f%92%e7%8f%ad%e7%94%9f%e7%94%b3%e8%ab%8b%e6%89%8b%e7%ba%8c/",
+      "verified": false
+    },
+    {
+      "match": "葵涌苏浙公学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.kcckc.edu.hk/index.php/2026/07/21/2026transferstd/",
+      "verified": false
+    },
+    {
+      "match": "裘锦秋中学（元朗）",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中二 中五 中四",
+      "deadline": "2026-10-23",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.jccssyl.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "赛马会万钧毅智书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 小五 小六",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.jcmkec.edu.hk/tc/content.php?wid=45",
+      "verified": false
+    },
+    {
+      "match": "路德会梁鉅镠小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小五",
+      "deadline": "2026-11-20",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.lkklps.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "金文泰中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中五 中六 中四",
+      "deadline": "2026-11-03",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.clementi.edu.hk/tc/content.php?wid=245",
+      "verified": false
+    },
+    {
+      "match": "长沙湾天主教小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2026-08-31",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://cswcps.edu.hk/%E3%80%90%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%E3%80%91%E5%9B%A0%E6%87%89%E5%8D%80%E5%85%A7%E5%85%AC%E7%87%9F%E6%88%BF%E5%B1%8B%E8%90%BD%E6%88%90-%E6%9C%AC%E6%A0%A1%E7%89%B9%E5%BB%B6%E9%95%B7202627%E5%AD%B8%E5%B9%B4%E5%B0%8F%E4%B8%80%E8%87%B3%E5%B0%8F%E4%BA%94%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%87%B38%E6%9C%8831%E6%97%A5",
+      "verified": false
+    },
+    {
+      "match": "青山天主教小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://cpcps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "verified": false
+    },
+    {
+      "match": "顺德联谊总会伍冕端小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小六",
+      "deadline": "2027-06-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.stfawmtps.edu.hk/content.php?wid=147",
+      "verified": false
+    },
+    {
+      "match": "顺德联谊总会梁洁华小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 中三 小一 小六",
+      "deadline": "2026-12-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.lkw.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "顺德联谊总会郑裕彤中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一",
+      "deadline": "2027-01-04",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.cyt.edu.hk/tc/latest_new/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D-2026-27%E5%B9%B4%E5%BA%A6%E5%85%A5%E8%AE%80%E4%B8%AD%E4%B8%80",
+      "verified": false
+    },
+    {
+      "match": "香海正觉莲社佛教正慧小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-09-17",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.wisdom.edu.hk/tc/admission.php?cate=2",
+      "verified": false
+    },
+    {
+      "match": "香海正觉莲社佛教正觉莲社学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-11-23",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.bcklas.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "香海正觉莲社佛教马锦灿纪念英文中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三 中二 中五 中四 小六",
+      "deadline": "2026-12-08",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.bmkc.edu.hk/",
+      "verified": false
+    },
+    {
+      "match": "香海正觉莲社佛教黄藻森学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "K3 中一 小一 小三 小二 小五",
+      "deadline": "2026-11-03",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.bwcss.edu.hk/index.php?s=4_52&tid=1841",
+      "verified": false
+    },
+    {
+      "match": "香港仔工业学校",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中六 小五 小六",
+      "deadline": "2025-10-02",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.ats.edu.hk/index.php/2018-11-26-06-17-11/f1admission/2018-11-26-06-21-54",
+      "verified": false
+    },
+    {
+      "match": "香港真光中学附属小学暨幼稚园",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "K2 中一 小一",
+      "deadline": "2021-01-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.tlhkps.edu.hk/tc/content.php?wid=17",
+      "verified": false
+    },
+    {
+      "match": "香港邓镜波书院",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中二 中四 小六",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://hktkpc.edu.hk/tc/s2-s5-admission",
+      "verified": false
+    },
+    {
+      "match": "香港青年协会李兆基小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.lskps.edu.hk/%E6%8F%92%E7%8F%AD%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5",
+      "verified": false
+    },
+    {
+      "match": "马头涌官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2025-04-23",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.mtcgps.edu.hk/content.php?wid=97",
+      "verified": false
+    },
+    {
+      "match": "马鞍山灵粮小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "https://www.mosllps.edu.hk/index.php?s=1_205&eid=354",
+      "verified": false
+    },
+    {
+      "match": "鸭脷洲街坊学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-09-01",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "link": "http://www.akps.edu.hk/pages/app.php",
+      "verified": false
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11 中旬起",
+      "text": "中一派位电子平台开始登记，以「智方便+」绑定后可递交自行分配、统一派位及跨网派位"
+    },
+    {
+      "date": "2026-12-03 至 2027-01-18",
+      "text": "非参加派位学生（含新来港儿童）带身份证明、出生证明、小学最高年级在学／毕业证明正副本，到教育局学位分配组领表；地址：九龙塘沙福道 19 号西座平台，查询 2832 7740"
+    },
+    {
+      "date": "2026-12-03 至 2027-01-04",
+      "text": "跨网派位第一批申请"
+    },
+    {
+      "date": "2027-01-04 至 2027-01-18",
+      "text": "中一自行分配学位递交，最多 2 所、不受校网限制；电子与纸本不可重复"
+    },
+    {
+      "date": "2027-01-25 至 2027-03-01",
+      "text": "跨网派位最后一批申请"
+    },
+    {
+      "date": "2027-03-31",
+      "text": "自行分配学位正取通知，电子平台上午 10 时起可查"
+    },
+    {
+      "date": "2027-07-06",
+      "text": "中一派位放榜；7/8–7/9 注册"
+    },
+    {
+      "date": "2027-05 至 2027-08",
+      "text": "教育局资助中一学位申请（从未经派位获派中一、从未就读官津直资中学者适用）"
+    }
+  ]
+}

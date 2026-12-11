@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>插班信息 · 管理</title>
+<style>
+:root{--ink:#111827;--mut:#6b7280;--line:#e5e7eb;--acc:#1d4ed8;--bg:#f6f7f9;--ok:#15803d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,"PingFang SC",sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:12px 16px;position:sticky;top:0;z-index:9;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+h1{font-size:15px;margin:0 auto 0 0}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 12px;cursor:pointer}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:960px;margin:0 auto;padding:14px 14px 120px}
+#gate{max-width:380px;margin:60px auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+#gate input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;margin:10px 0}
+.item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item.sel{border-color:#22c55e;box-shadow:0 0 0 2px #dcfce7}
+.item.dup{opacity:.55}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.name{font-weight:600}
+.tag{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.date{color:var(--acc);font-weight:600}
+.snip{color:var(--mut);font-size:13px;margin:6px 0}
+.links a{font-size:12px;color:var(--acc);margin-right:12px}
+.pick{margin-left:auto}
+.foot{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#msg{font-size:12px;color:var(--mut)}
+.run{font-size:12px;color:var(--mut);margin:2px 0}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <b>管理员登录</b>
+  <input id="pass" type="password" placeholder="输入管理口令">
+  <button class="primary" id="login">进入</button>
+  <div id="gateMsg" style="font-size:12px;color:#b91c1c;margin-top:8px"></div>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <h1>插班信息 · 管理</h1>
+    <button id="refresh">抓取最新信息</button>
+    <button id="statusBtn">查看状态</button>
+    <button data-f="all" class="on">全部</button>
+    <button data-f="primary">小学</button>
+    <button data-f="secondary">中学</button>
+    <button data-f="dated">有日期</button>
+    <button id="logout">退出</button>
+  </header>
+  <main>
+    <div id="runInfo"></div>
+    <div id="list"></div>
+  </main>
+  <div class="foot">
+    <span id="count">已选 0 条</span>
+    <button class="primary" id="publish" disabled>发布选中并重建站点</button>
+    <span id="msg"></span>
+  </div>
+</div>
+
+<script>
+var pass = sessionStorage.getItem('adminPass') || '';
+var DATA = [], sel = {}, filter = 'all';
+var $ = function (id) { return document.getElementById(id); };
+
+function api(path, opts) {
+  opts = opts || {};
+  opts.headers = Object.assign({'x-admin-pass': pass}, opts.headers || {});
+  return fetch(path, opts).then(function (r) {
+    return r.json().then(function (j) {
+      if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status));
+      return j;
+    });
+  });
+}
+
+function esc(s) {
+  return (s || '').replace(/[&<>"]/g, function (c) {
+    return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c];
+  });
+}
+
+function loadCandidates() {
+  $('list').innerHTML = '<div class="item">加载中…</div>';
+  api('/api/candidates').then(function (res) {
+    DATA = res.items || [];
+    DATA.forEach(function (r, i) {
+      r.deadline = toIso(r['疑似日期']);
+      r.level = r['学段'] === '小学' ? 'primary' : 'secondary';
+    });
+    render();
+  }).catch(function (e) {
+    $('list').innerHTML = '<div class="item">' + esc(e.message) + '</div>';
+  });
+}
+
+function toIso(s) {
+  if (!s) return '';
+  var m = s.match(/(20\d{2})\s*[-/年.]\s*(\d{1,2})\s*[-/月.]\s*(\d{1,2})/);
+  if (m) return m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2);
+  m = s.match(/(\d{1,2})\s*\/\s*(\d{1,2})\s*\/\s*(20\d{2})/);
+  if (m) return m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
+  return '';
+}
+
+function render() {
+  var html = '';
+  DATA.forEach(function (d, i) {
+    if (filter === 'primary' && d.level !== 'primary') return;
+    if (filter === 'secondary' && d.level !== 'secondary') return;
+    if (filter === 'dated' && !d.deadline) return;
+    html += '<div class="item' + (sel[i] ? ' sel' : '') + '">' +
+      '<div class="top"><span class="name">' + esc(d['学校']) + '</span>' +
+      '<span class="tag">' + (d.level === 'primary' ? '小学' : '中学') + '</span>' +
+      (d['年级'] ? '<span class="tag">' + esc(d['年级']) + '</span>' : '') +
+      (d.deadline ? '<span class="date">' + d.deadline + '</span>' : '') +
+      (d['提示'] ? '<span class="tag" style="color:#b45309;border-color:#fcd34d">' + esc(d['提示']) + '</span>' : '') +
+      '<span class="pick"><button data-i="' + i + '">' + (sel[i] ? '✓ 已选' : '收录') + '</button></span></div>' +
+      '<div class="snip">' + esc(d['片段']) + '</div>' +
+      '<div class="links"><a href="' + esc(d['命中页'] || d['官网']) + '" target="_blank" rel="noopener">打开命中页</a>' +
+      '<a href="' + esc(d['官网']) + '" target="_blank" rel="noopener">学校官网</a>' +
+      (d['电话'] ? '<span style="font-size:12px;color:var(--mut)">☎ ' + esc(d['电话']) + '</span>' : '') +
+      '</div></div>';
+  });
+  $('list').innerHTML = html || '<div class="item">还没有抓取结果，先点右上角「抓取最新信息」</div>';
+  var n = Object.keys(sel).length;
+  $('count').textContent = '已选 ' + n + ' 条';
+  $('publish').disabled = !n;
+}
+
+function showStatus() {
+  $('runInfo').innerHTML = '<div class="item">查询状态…</div>';
+  api('/api/status').then(function (res) {
+    var lines = [];
+    [['抓取', res.crawl], ['重建', res.build]].forEach(function (pair) {
+      pair[1].slice(0, 2).forEach(function (r) {
+        lines.push('<div class="run">' + pair[0] + ' · ' + r.created_at.replace('T', ' ').slice(0, 16) +
+          ' · ' + (r.status === 'completed' ? (r.conclusion === 'success' ? '成功' : r.conclusion) : r.status) +
+          ' · <a href="' + r.url + '" target="_blank" rel="noopener">日志</a></div>');
+      });
+    });
+    $('runInfo').innerHTML = '<div class="item">' + (lines.join('') || '还没有运行记录') + '</div>';
+  }).catch(function (e) {
+    $('runInfo').innerHTML = '<div class="item">' + esc(e.message) + '</div>';
+  });
+}
+
+$('login').onclick = function () {
+  pass = $('pass').value.trim();
+  if (!pass) return;
+  fetch('/api/status', {headers: {'x-admin-pass': pass}}).then(function (r) {
+    if (!r.ok) throw new Error('口令不正确');
+    sessionStorage.setItem('adminPass', pass);
+    $('gate').hidden = true;
+    $('app').hidden = false;
+    loadCandidates();
+    showStatus();
+  }).catch(function (e) { $('gateMsg').textContent = e.message; });
+};
+
+$('refresh').onclick = function () {
+  if (!confirm('开始扫描全港 943 所学校官网？大约需要 3–5 分钟。')) return;
+  $('msg').textContent = '正在触发…';
+  api('/api/refresh', {method: 'POST'}).then(function (res) {
+    $('msg').textContent = res.message;
+    setTimeout(showStatus, 3000);
+  }).catch(function (e) { $('msg').textContent = e.message; });
+};
+
+$('statusBtn').onclick = showStatus;
+
+$('publish').onclick = function () {
+  var arr = Object.keys(sel).map(function (i) {
+    var d = DATA[i];
+    return {school: d['学校'], level: d.level, grades: d['年级'], deadline: d.deadline, link: d['命中页'] || d['官网']};
+  });
+  if (!arr.length) return;
+  $('publish').disabled = true;
+  $('msg').textContent = '提交中…';
+  api('/api/publish', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify(arr)
+  }).then(function (res) {
+    $('msg').textContent = '已发布：新增 ' + res.added + ' 条，站内共 ' + res.total + ' 条，正在重建';
+    sel = {};
+    setTimeout(showStatus, 3000);
+    render();
+  }).catch(function (e) {
+    $('msg').textContent = '失败：' + e.message;
+    $('publish').disabled = false;
+  });
+};
+
+$('logout').onclick = function () {
+  sessionStorage.removeItem('adminPass');
+  location.reload();
+};
+
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.f) {
+    filter = b.dataset.f;
+    document.querySelectorAll('header button[data-f]').forEach(function (x) {
+      x.classList.toggle('on', x === b);
+    });
+    render();
+    return;
+  }
+  if (b.dataset.i !== undefined) {
+    var i = b.dataset.i;
+    if (sel[i]) delete sel[i]; else sel[i] = 1;
+    render();
+  }
+});
+
+if (pass) {
+  fetch('/api/status', {headers: {'x-admin-pass': pass}}).then(function (r) {
+    if (!r.ok) throw new Error();
+    $('gate').hidden = true;
+    $('app').hidden = false;
+    loadCandidates();
+    showStatus();
+  }).catch(function () { sessionStorage.removeItem('adminPass'); });
+}
+</script>
+</body>
+</html>
