@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "只记录可核对的事实：年级、截止日、材料、报名渠道。verified=true 表示已见校方原页或官方 PDF；verified=false 表示只见资讯汇总，递交前须致电确认。",
   "items": [
     {
@@ -1781,6 +1781,66 @@
       "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
       "exam": "",
       "link": "http://www.wcbss.edu.hk/page/238/?m=1856462799533&amp;s=2574718426015",
+      "verified": false
+    },
+    {
+      "match": "上水惠州公立学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 小一",
+      "deadline": "2026-12-14",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.waichow.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "保良局西区妇女福利会冯李佩瑶小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-12-12",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.plkflpy.edu.hk/17011/%e6%b6%88%e6%81%af%e6%b4%bb%e5%8b%95/%e6%89%80%e6%9c%89%e6%b6%88%e6%81%af%e5%8f%8a%e6%b4%bb%e5%8b%95/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e6%8b%9b%e6%94%b62026-2027%e5%b9%b4%e5%ba%a6%e4%b8%8a%e5%ad%b8%e6%9c%9f-%e4%ba%8c%e3%80%81%e5%9b%9b%e5%b9%b4%e7%b4%9a%e6%8f%92%e7%8f%ad%e7%94%9f/",
+      "verified": false
+    },
+    {
+      "match": "啬色园主办可铭学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-12",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.homing.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "慈幼学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-12-13",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.salesian.edu.hk/wp/interim_admission/",
+      "verified": false
+    },
+    {
+      "match": "港澳信义会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小五 小四",
+      "deadline": "2026-12-10",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.hkmlcps.edu.hk",
       "verified": false
     }
   ],
