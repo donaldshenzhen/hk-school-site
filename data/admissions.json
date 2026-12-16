@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "只记录可核对的事实：年级、截止日、材料、报名渠道。verified=true 表示已见校方原页或官方 PDF；verified=false 表示只见资讯汇总，递交前须致电确认。",
   "items": [
     {
@@ -1841,6 +1841,138 @@
       "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
       "exam": "",
       "link": "http://www.hkmlcps.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "上水惠州公立学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P2 P3 小一",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.waichow.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "中西区圣安多尼学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小五",
+      "deadline": "2026-12-08",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.cwsa.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "启基学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "2026-12-16",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.ccs.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "慈幼学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小六",
+      "deadline": "2026-12-22",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.salesian.edu.hk/wp/interim_admission/",
+      "verified": false
+    },
+    {
+      "match": "港澳信义会小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "中一 小一 小五 小四",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.hkmlcps.edu.hk",
+      "verified": false
+    },
+    {
+      "match": "港澳信义会黄陈淑英纪念学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P4 小一",
+      "deadline": "2026-05-20",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.wcsy.edu.hk/category/%e5%ad%b8%e6%a0%a1%e6%a6%82%e8%a6%bd/%e5%b0%8f%e4%b8%80%e5%8f%8a%e6%8f%92%e7%8f%ad%e7%94%9f%e5%85%a5%e5%ad%b8%e8%b3%87%e6%96%99/",
+      "verified": false
+    },
+    {
+      "match": "玛利诺神父教会学校（小学部）",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "P1 P3 P4 P5 P6 小一",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.mfsp.edu.hk/tc/",
+      "verified": false
+    },
+    {
+      "match": "石湖墟公立学校",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一 小二 小五",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.swhps.edu.hk/index.php?s=2_52&tid=188",
+      "verified": false
+    },
+    {
+      "match": "般咸道官立小学",
+      "level": "primary",
+      "kind": "插班",
+      "grades": "小一",
+      "deadline": "",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://brgps.edu.hk/tc/content.php?wid=47",
+      "verified": false
+    },
+    {
+      "match": "葵涌苏浙公学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一 中三",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "https://www.kcckc.edu.hk/index.php/2026/07/21/2026transferstd/",
+      "verified": false
+    },
+    {
+      "match": "香海正觉莲社佛教正觉中学",
+      "level": "secondary",
+      "kind": "插班",
+      "grades": "中一",
+      "deadline": "2026-12-15",
+      "apply": "",
+      "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+      "exam": "",
+      "link": "http://www.bckss.edu.hk",
       "verified": false
     }
   ],
