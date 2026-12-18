@@ -2,14 +2,21 @@ name: crawl
 
 on:
   workflow_dispatch:
+  schedule:
+    # 每天 22:00 UTC = 次日 06:00 香港时间
+    - cron: "0 22 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
 
@@ -20,14 +27,18 @@ jobs:
       - name: 扫描全港学校官网
         run: python3 scripts/crawl_admissions.py --workers 10
 
-      - name: 提交抓取结果
+      - name: 自动收录新公告并重建站点
+        run: python3 scripts/auto_publish.py
+
+      - name: 提交结果
         run: |
           git config user.name "hk-school-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/crawl/candidates.csv data/crawl/candidates.json
+          git add data/crawl/candidates.csv data/crawl/candidates.json \
+                  data/admissions.json data/schools.json index.html
           if git diff --cached --quiet; then
-            echo "抓取结果无变化"
+            echo "本次抓取无新增，也没有变化"
           else
-            git commit -m "crawl: 更新插班抓取结果 $(date +%F)"
+            git commit -m "crawl: 每日抓取并更新站点 $(date +%F)"
             git push
           fi

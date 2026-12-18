@@ -124,38 +124,66 @@ def candidate_links(base, html_text):
 
 STRONG_WORDS = ["截止", "學位空缺", "学位空缺", "招收", "招生", "申請表", "申请表格", "報名", "报名", "遞交", "递交"]
 
+VAC_WORDS = ["學位空缺", "学位空缺", "學額", "学额", "尚餘", "尚余", "餘額", "余额"]
+
+APPLY_WORDS = ["招收", "招生", "申請表", "申请表格", "表格", "遞交", "递交", "報名", "报名", "截止"]
 
 YEAR_RE = re.compile(r"20\d{2}")
 
 
+def window_dates(win):
+    out = []
+    for m in DATE_RE.findall(win) + SHORT_DATE_RE.findall(win):
+        d = re.sub(r"\s+", "", m)
+        if d not in out:
+            out.append(d)
+    return out
+
+
+def deadline_after(win):
+    """取「截止」后面最近的一个日期，作为截止日。"""
+    for m in re.finditer("截止", win):
+        tail = win[m.end(): m.end() + 40]
+        d = DATE_RE.search(tail) or SHORT_DATE_RE.search(tail)
+        if d:
+            return re.sub(r"\s+", "", d.group(1))
+    return ""
+
+
 def scan_page(text, keywords=PAGE_WORDS):
-    """给页面打分：导航菜单里的「插班生」链接不算，必须有日期/空缺/年级同现。"""
+    """给页面打分：导航菜单里的「插班生」链接不算，必须有日期/空缺/年级同现。
+
+    有「學位空缺／學額」的窗口优先级最高，避免被「小一入學及各級插班」
+    这种导航带到小一收生页，把收生日期误当插班截止日。
+    """
     found = [w for w in keywords if w in text]
     if not found:
         return None
-    dates = []
-    for m in DATE_RE.findall(text) + SHORT_DATE_RE.findall(text):
-        d = re.sub(r"\s+", "", m)
-        if d not in dates:
-            dates.append(d)
     grades = sorted(set(GRADE_RE.findall(text)))
 
-    snippet, best, years, strong = "", -1, [], False
+    windows = []
     for m in re.finditer("插班", text):
-        i = m.start()
-        win = text[max(0, i - 120): i + 180]
+        win = text[max(0, m.start() - 120): m.start() + 180]
         has_date = bool(DATE_RE.search(win) or SHORT_DATE_RE.search(win))
-        has_vac = any(w in win for w in ["學位空缺", "学位空缺", "學額", "學额", "尚餘", "尚余"])
-        has_apply = any(w in win for w in ["招收", "招生", "申請表", "申请表格", "表格", "遞交", "递交", "報名", "报名", "截止"])
+        has_vac = any(w in win for w in VAC_WORDS)
+        has_apply = any(w in win for w in APPLY_WORDS)
         score = (3 if has_date else 0) + (2 if has_vac else 0) + (1 if has_apply else 0) \
                 + (1 if GRADE_RE.search(win) else 0)
-        if score > best:
-            best, snippet = score, win
-            years = sorted(set(YEAR_RE.findall(win)))
-            strong = has_vac or (has_date and has_apply)
-    if best < 0:
+        windows.append({"win": win, "date": has_date, "vac": has_vac,
+                        "apply": has_apply, "score": score})
+
+    if windows:
+        vacs = [w for w in windows if w["vac"]]
+        best = max(vacs or windows, key=lambda w: w["score"])
+    else:
         i = min(text.find(w) for w in found if text.find(w) >= 0)
-        snippet, best = text[max(0, i - 90): i + 150], 0
+        best = {"win": text[max(0, i - 90): i + 150], "date": False,
+                "vac": False, "apply": False, "score": 0}
+
+    snippet = best["win"]
+    dates = window_dates(snippet)
+    years = sorted(set(YEAR_RE.findall(snippet)))
+    strong = best["vac"] or (best["date"] and best["apply"])
 
     hint = ""
     if years and max(int(y) for y in years) < datetime.now().year:
@@ -163,6 +191,7 @@ def scan_page(text, keywords=PAGE_WORDS):
 
     return {"words": found[:6], "dates": dates[:4], "grades": grades[:6],
             "snippet": snippet, "strong": strong, "hint": hint,
+            "deadline": deadline_after(snippet), "vac": best["vac"],
             "years": years[-2:]}
 
 
@@ -171,8 +200,8 @@ def crawl_school(school):
     row = {
         "状态": "", "学校": school["name"], "学段": "小学" if school["level"] == "primary" else "中学",
         "区域": school.get("district", ""), "类别": school.get("type", ""), "电话": school.get("phone", ""),
-        "官网": site, "命中页": "", "命中词": "", "疑似日期": "", "年级": "", "片段": "",
-        "提示": "", "抓取时间": "",
+        "官网": site, "命中页": "", "命中词": "", "疑似日期": "", "疑似截止": "",
+        "空缺": "", "年级": "", "片段": "", "提示": "", "抓取时间": "",
     }
     if not site:
         row["状态"] = "无官网"
@@ -216,6 +245,8 @@ def crawl_school(school):
         "状态": "强命中" if best.get("strong") else "待看",
         "命中词": "、".join(best["words"]),
         "疑似日期": " / ".join(best["dates"]),
+        "疑似截止": best.get("deadline", ""),
+        "空缺": "有" if best.get("vac") else "",
         "年级": " ".join(best["grades"]),
         "片段": best["snippet"][:260],
         "提示": best.get("hint", ""),
@@ -254,7 +285,8 @@ def main():
                 s = futures[fut]
                 row = {"状态": f"异常 {type(e).__name__}", "学校": s["name"], "学段": "", "区域": "",
                        "类别": "", "电话": s.get("phone", ""), "官网": s.get("site", ""), "命中页": "",
-                       "命中词": "", "疑似日期": "", "年级": "", "片段": "", "抓取时间": ""}
+                       "命中词": "", "疑似日期": "", "疑似截止": "", "空缺": "",
+                       "年级": "", "片段": "", "抓取时间": ""}
             rows.append(row)
             if done % 20 == 0 or done == len(schools):
                 hits = sum(1 for r in rows if r["状态"] in ("强命中", "PDF待看", "待看"))
@@ -263,7 +295,8 @@ def main():
     order = {"强命中": 0, "PDF待看": 1, "待看": 2}
     rows.sort(key=lambda r: (order.get(r["状态"], 9), r["学校"]))
 
-    fields = ["状态", "学校", "学段", "区域", "类别", "电话", "官网", "命中页", "命中词", "疑似日期", "年级", "片段", "提示", "抓取时间"]
+    fields = ["状态", "学校", "学段", "区域", "类别", "电话", "官网", "命中页", "命中词",
+              "疑似日期", "疑似截止", "空缺", "年级", "片段", "提示", "抓取时间"]
     csv_path = OUT_DIR / "candidates.csv"
     with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)

@@ -165,7 +165,7 @@ $('login').onclick = function () {
 };
 
 $('refresh').onclick = function () {
-  if (!confirm('开始扫描全港 943 所学校官网？大约需要 3–5 分钟。')) return;
+  if (!confirm('立即扫描全港 943 所学校官网？约 3–5 分钟。\n\n抓到的「还没截止」的插班公告会自动上线，其余进候选池等你勾选。\n（系统每天 06:00 也会自动跑一次，通常不需要手动点。）')) return;
   $('msg').textContent = '正在触发…';
   api('/api/refresh', {method: 'POST'}).then(function (res) {
     $('msg').textContent = res.message;

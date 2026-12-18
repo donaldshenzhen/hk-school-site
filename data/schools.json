@@ -405,7 +405,17 @@
   "classes": "12",
   "through": "英皇书院、庇理罗士女子中学、金文泰中学、\n邓肇坚维多利亚官立中学",
   "principal": "李明佳",
-  "region": "港岛"
+  "region": "港岛",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一",
+    "deadline": "2026-12-23",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "link": "https://brgps.edu.hk/tc/content.php?wid=47",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p11",

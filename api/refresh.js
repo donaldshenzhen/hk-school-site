@@ -6,7 +6,8 @@ module.exports = async (req, res) => {
   if (!requirePassword(req, res)) return;
   try {
     await dispatch("crawl.yml");
-    return res.status(200).json({ ok: true, message: "已触发抓取，约 3–5 分钟后可在状态里看到结果" });
+    return res.status(200).json({ ok: true,
+      message: "已触发抓取，约 3–5 分钟后自动上线的公告可在站上看到；其余进候选池等你勾选" });
   } catch (err) {
     return res.status(500).json({ error: String(err.message || err) });
   }
