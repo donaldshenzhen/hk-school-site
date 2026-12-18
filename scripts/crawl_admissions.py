@@ -150,6 +150,26 @@ def deadline_after(win):
     return ""
 
 
+def page_deadline(text):
+    """整页兜底：取离「插班」最近的那处「截止」日期（含「某日期截止」写法）。"""
+    pos = [m.start() for m in re.finditer("插班", text)]
+    if not pos:
+        return ""
+    best = None
+    for m in re.finditer("截止", text):
+        after = DATE_RE.search(text[m.end(): m.end() + 40]) or \
+            SHORT_DATE_RE.search(text[m.end(): m.end() + 40])
+        before = DATE_RE.search(text[max(0, m.start() - 30): m.start()]) or \
+            SHORT_DATE_RE.search(text[max(0, m.start() - 30): m.start()])
+        d = after or before
+        if not d:
+            continue
+        dist = min(abs(m.start() - p) for p in pos)
+        if dist <= 400 and (best is None or dist < best[0]):
+            best = (dist, re.sub(r"\s+", "", d.group(1)))
+    return best[1] if best else ""
+
+
 def scan_page(text, keywords=PAGE_WORDS):
     """给页面打分：导航菜单里的「插班生」链接不算，必须有日期/空缺/年级同现。
 
@@ -191,8 +211,8 @@ def scan_page(text, keywords=PAGE_WORDS):
 
     return {"words": found[:6], "dates": dates[:4], "grades": grades[:6],
             "snippet": snippet, "strong": strong, "hint": hint,
-            "deadline": deadline_after(snippet), "vac": best["vac"],
-            "years": years[-2:]}
+            "deadline": deadline_after(snippet) or page_deadline(text),
+            "vac": best["vac"], "years": years[-2:]}
 
 
 def crawl_school(school):
