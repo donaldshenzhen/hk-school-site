@@ -91,7 +91,7 @@ function loadCandidates() {
   api('/api/candidates').then(function (res) {
     DATA = res.items || [];
     DATA.forEach(function (r, i) {
-      r.deadline = toIso(r['疑似日期']);
+      r.deadline = toIso(r['疑似截止']) || toIso(r['疑似日期']);
       r.level = r['学段'] === '小学' ? 'primary' : 'secondary';
     });
     render();
@@ -120,6 +120,7 @@ function render() {
       '<span class="tag">' + (d.level === 'primary' ? '小学' : '中学') + '</span>' +
       (d['年级'] ? '<span class="tag">' + esc(d['年级']) + '</span>' : '') +
       (d.deadline ? '<span class="date">' + d.deadline + '</span>' : '') +
+      (d['空缺'] === '有' ? '<span class="tag" style="color:#0f766e;border-color:#99f6e4">有空缺</span>' : '') +
       (d['提示'] ? '<span class="tag" style="color:#b45309;border-color:#fcd34d">' + esc(d['提示']) + '</span>' : '') +
       '<span class="pick"><button data-i="' + i + '">' + (sel[i] ? '✓ 已选' : '收录') + '</button></span></div>' +
       '<div class="snip">' + esc(d['片段']) + '</div>' +

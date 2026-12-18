@@ -14,6 +14,7 @@
 
 import argparse
 import csv
+import io
 import json
 import re
 import ssl
@@ -25,6 +26,11 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
+
+try:
+    from pypdf import PdfReader
+except ImportError:  # 未安装时退化成「PDF待看」，不影响整体抓取
+    PdfReader = None
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "data" / "crawl"
@@ -70,6 +76,45 @@ def fetch(url, timeout=12):
         return f"ERR {e.reason}"[:80], "", url
     except Exception as e:  # 超时、连接重置等
         return f"ERR {type(e).__name__}"[:80], "", url
+
+
+def fetch_bytes(url, timeout=30, limit=8_000_000):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "application/pdf,*/*;q=0.8",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+            return resp.read(limit)
+    except Exception:
+        return b""
+
+
+def pdf_text(url):
+    """下载 PDF 并抽出文字。失败、不是 PDF 或未装 pypdf 时返回空串。"""
+    if PdfReader is None:
+        return ""
+    raw = fetch_bytes(url)
+    if not raw or b"%PDF" not in raw[:1024]:
+        return ""
+    try:
+        reader = PdfReader(io.BytesIO(raw))
+        chunks = [(page.extract_text() or "") for page in reader.pages[:12]]
+    except Exception:
+        return ""
+    return re.sub(r"\s+", " ", " ".join(chunks))
+
+
+def pdf_links(base, html_text, limit=3):
+    """页面里挂的 PDF 链接（多为招生须知、申请表）。"""
+    out = []
+    for href in re.findall(r'''href=["']?([^"'>\s]+?\.pdf)''', html_text, re.I):
+        url = urllib.parse.urljoin(base, href)
+        if url not in out:
+            out.append(url)
+        if len(out) >= limit:
+            break
+    return out
 
 
 def decode(raw, charset):
@@ -140,33 +185,33 @@ def window_dates(win):
     return out
 
 
-def deadline_after(win):
-    """取「截止」后面最近的一个日期，作为截止日。"""
-    for m in re.finditer("截止", win):
-        tail = win[m.end(): m.end() + 40]
-        d = DATE_RE.search(tail) or SHORT_DATE_RE.search(tail)
-        if d:
-            return re.sub(r"\s+", "", d.group(1))
-    return ""
+def deadline_near(text, max_anchor=400):
+    """找离「插班」最近的那处「截止」，再取紧邻它的日期。
 
-
-def page_deadline(text):
-    """整页兜底：取离「插班」最近的那处「截止」日期（含「某日期截止」写法）。"""
-    pos = [m.start() for m in re.finditer("插班", text)]
-    if not pos:
-        return ""
+    「2027年2月26日截止報名」这种日期在前、「截止日期：3月9日」这种日期在后，
+    都按字符距离取最近的一个，避免抓到旁边的考试日期。
+    """
+    anchors = [m.start() for m in re.finditer("插班", text)] or [0]
     best = None
     for m in re.finditer("截止", text):
-        after = DATE_RE.search(text[m.end(): m.end() + 40]) or \
-            SHORT_DATE_RE.search(text[m.end(): m.end() + 40])
-        before = DATE_RE.search(text[max(0, m.start() - 30): m.start()]) or \
-            SHORT_DATE_RE.search(text[max(0, m.start() - 30): m.start()])
-        d = after or before
-        if not d:
+        anchor_dist = min(abs(m.start() - a) for a in anchors)
+        if anchor_dist > max_anchor:
             continue
-        dist = min(abs(m.start() - p) for p in pos)
-        if dist <= 400 and (best is None or dist < best[0]):
-            best = (dist, re.sub(r"\s+", "", d.group(1)))
+        before_at = max(0, m.start() - 30)
+        near = [(m.start() - d.end(), d.group(1))
+                for d in DATE_RE.finditer(text, before_at, m.start())]
+        near += [(m.start() - d.end(), d.group(1))
+                 for d in SHORT_DATE_RE.finditer(text, before_at, m.start())]
+        near += [(d.start(), d.group(1))
+                 for d in DATE_RE.finditer(text, m.end(), m.end() + 40)]
+        near += [(d.start(), d.group(1))
+                 for d in SHORT_DATE_RE.finditer(text, m.end(), m.end() + 40)]
+        if not near:
+            continue
+        date_dist, value = min(near, key=lambda c: c[0])
+        key = (anchor_dist, date_dist)
+        if best is None or key < best[0]:
+            best = (key, re.sub(r"\s+", "", value))
     return best[1] if best else ""
 
 
@@ -211,8 +256,7 @@ def scan_page(text, keywords=PAGE_WORDS):
 
     return {"words": found[:6], "dates": dates[:4], "grades": grades[:6],
             "snippet": snippet, "strong": strong, "hint": hint,
-            "deadline": deadline_after(snippet) or page_deadline(text),
-            "vac": best["vac"], "years": years[-2:]}
+            "deadline": deadline_near(snippet), "vac": best["vac"], "years": years[-2:]}
 
 
 def crawl_school(school):
@@ -234,12 +278,21 @@ def crawl_school(school):
 
     best = None
     for url, label in candidate_links(final or site, html_text):
-        if url.lower().endswith(".pdf"):
-            info = {"words": ["PDF"], "dates": [], "grades": [], "snippet": label, "strong": False}
+        if url.lower().split("?")[0].endswith(".pdf"):
+            text = pdf_text(url)
+            info = scan_page(text) if text else None
+            if info:
+                if not best or info["strong"] or len(info["words"]) > len(best["words"]):
+                    best, best["url"] = info, url
+                    row["命中页"] = url
+                if best.get("strong"):
+                    break
+                continue
             row.update({"命中页": url, "状态": "PDF待看"})
             if not best:
-                best = info
+                best = {"words": ["PDF"], "dates": [], "grades": [], "snippet": label, "strong": False}
             continue
+
         st2, page, _ = fetch(url)
         if st2 != 200 or not page:
             continue
@@ -250,6 +303,18 @@ def crawl_school(school):
             row["命中页"] = url
         if best and best.get("strong"):
             break
+        # 招生页只贴了 PDF 附件时，抽 PDF 内容再判断一次
+        if not best or not best.get("strong"):
+            for pdf_url in pdf_links(url, page):
+                ptxt = pdf_text(pdf_url)
+                pinfo = scan_page(ptxt) if ptxt else None
+                if pinfo and pinfo["strong"]:
+                    best = pinfo
+                    best["url"] = pdf_url
+                    row["命中页"] = pdf_url
+                    break
+            if best and best.get("strong"):
+                break
 
     if not best or not best.get("strong"):
         home = scan_page(plain(html_text))
