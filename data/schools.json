@@ -10404,7 +10404,17 @@
   "classes": "24",
   "bus": "有",
   "principal": "邹桂芳",
-  "region": "新界"
+  "region": "新界",
+  "admissions": [
+   {
+    "kind": "插班",
+    "grades": "小一",
+    "deadline": "2026-12-31",
+    "summary": "校方网页已列出插班资讯，细则、名额与考核方式以校方公布为准，递交前建议先致电校务处确认。",
+    "link": "https://www.sys.edu.hk/",
+    "verified": false
+   }
+  ]
  },
  {
   "id": "p365",
